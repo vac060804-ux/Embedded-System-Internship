@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"SAMPLE-0001 accepted, voltage=42 V, 42<60 so no alert","Accepted, voltage=42 V, no alert",PASS,Checked practice-data.csv SAMPLE-0001
+T02,Missing or empty input,Synthetic SAMPLE-SYN-01 with empty value rejected as SENSOR_FAULT,"Rejected as SENSOR_FAULT, empty value not used",PASS,"Synthetic example, labelled as synthetic - no missing rows in original CSV"
+T03,Constraint violation,SAMPLE-0003 flagged OVER_THRESHOLD because 71 > 56,"Flagged OVER_THRESHOLD, 71 > 56",PASS,Checked practice-data.csv SAMPLE-0003 temperature 71 vs threshold 56
