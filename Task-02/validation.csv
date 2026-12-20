@@ -1,0 +1,4 @@
+case_id,case_type,input,expected_result,observed_result,evidence,status,
+V-01,Normal,SAMPLE-0001 voltage value=42 threshold=60,NORMAL - OK, NORMAL - OK - from output.csv,output.csv row SAMPLE-0001,PASS,
+V-02,Empty / Missing-input,Synthetic test: value='' threshold=60,INVALID_MISSING - HOLD,INVALID_MISSING - HOLD - from manual test with empty value,Tested by running check_state('', '60') in simulator.py,PASS
+V-03,Constraint violation,Synthetic test: value=150 threshold=50 (value > 100),CONSTRAINT_VIOLATION - HOLD,CONSTRAINT_VIOLATION - HOLD - from manual test with value=150,Tested by running check_state('150', '50') in simulator.py,PASS
