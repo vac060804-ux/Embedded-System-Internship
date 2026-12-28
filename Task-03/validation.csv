@@ -1,0 +1,6 @@
+test_id,scenario,input_value,threshold,expected,observed,result
+T01,normal,42,60,NORMAL,NORMAL,PASS
+T02,missing,,60,INVALID_MISSING,INVALID_MISSING,PASS
+T03,out_of_range_high,150,60,CONSTRAINT_VIOLATION,CONSTRAINT_VIOLATION,PASS
+T04,out_of_range_low,-10,60,CONSTRAINT_VIOLATION,CONSTRAINT_VIOLATION,PASS
+T05,above_threshold,87,60,ALERT,ALERT,PASS
