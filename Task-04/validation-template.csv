@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,NORMAL,NORMAL,PASS,practice-data.csv SAMPLE-0001 Voltage 42 < threshold 60
+T02,Missing or empty input,INVALID_MISSING,INVALID_MISSING,PASS,Synthetic SYN-001 value = empty
+T03,Constraint violation,CONSTRAINT_VIOLATION,CONSTRAINT_VIOLATION,PASS,Synthetic SYN-002 value 150 > max 120
